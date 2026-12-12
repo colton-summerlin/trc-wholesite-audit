@@ -1,0 +1,12 @@
+{
+  "name": "trc-wholesite-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Whole-site audit and quote cross-check across the entire Texas Repair Costs corpus in ONE SubQ Savant request (no chunking, no RAG).",
+  "license": "MIT",
+  "scripts": {
+    "corpus": "node build-corpus.mjs",
+    "audit": "node audit.mjs",
+    "quote": "node audit.mjs --quote"
+  }
+}
